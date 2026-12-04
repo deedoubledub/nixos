@@ -69,7 +69,7 @@
     kubeseal
     nodejs_24
     openssl
-    texlive.combined.scheme-full
+    texliveFull
     virt-manager
     zathura
 
